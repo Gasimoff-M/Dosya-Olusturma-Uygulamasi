@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dosya Oluşturma Uygulaması", "deneme\Dosya Oluşturma Uygulaması.csproj", "{52F90305-C61E-4D69-B3CA-FBF05BEEE44A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52F90305-C61E-4D69-B3CA-FBF05BEEE44A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52F90305-C61E-4D69-B3CA-FBF05BEEE44A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52F90305-C61E-4D69-B3CA-FBF05BEEE44A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52F90305-C61E-4D69-B3CA-FBF05BEEE44A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4092BDFE-219F-4871-84FF-B4629D2B90D8}
+	EndGlobalSection
+EndGlobal
